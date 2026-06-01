@@ -1,8 +1,10 @@
-# Kapa.ai Agent — Zendesk Support App
+# Kapa Zendesk Agent
 
 A Zendesk Support sidebar app that puts a knowledge-base-grounded AI assistant next to every ticket. Support agents can ask follow-up questions, draft replies grounded in your connected documentation, and summarise tickets for handoff, all without leaving the Zendesk Agent Workspace.
 
-The app is powered by the Kapa Agent SDK and the Zendesk Apps Framework. Drafts are staged into the Zendesk composer for human review before they reach the customer, the agent always clicks Submit.
+The app is powered by the [Kapa Agent SDK](https://docs.kapa.ai/dev/agent/) and the Zendesk Apps Framework. Drafts are staged into the Zendesk composer for human review before they reach the customer, the agent always clicks Submit.
+
+For a full feature overview, see the [Zendesk Agent docs](https://docs.kapa.ai/integrations/zendesk-agent).
 
 |              Main Screen               |             Conversational             |     Inserting into Ticket Composer     |
 | :------------------------------------: | :------------------------------------: | :------------------------------------: |
