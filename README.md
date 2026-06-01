@@ -8,7 +8,7 @@ For a full feature overview, see the [Zendesk Agent docs](https://docs.kapa.ai/i
 
 |              Main Screen               |             Conversational             |     Inserting into Ticket Composer     |
 | :------------------------------------: | :------------------------------------: | :------------------------------------: |
-| <img width="540" alt="Main screen" src="https://github.com/user-attachments/assets/6f5dc5e8-2e00-42a5-8362-5aaf2743776a" /> | <img width="546" alt="Conversational" src="https://github.com/user-attachments/assets/e8e53fac-37e3-43ba-93bd-b72fb973d4f7" /> | <img width="541" alt="Inserting draft" src="https://github.com/user-attachments/assets/2d7a94bf-a930-4cde-812d-6c5b778dcb93" /> |
+| <img width="476" height="742" alt="image" src="https://github.com/user-attachments/assets/942e7ad5-27b3-4715-aec7-ee66ceef9138" /> | <img width="469" height="742" alt="image" src="https://github.com/user-attachments/assets/5ae908c9-1542-45e3-a7c1-b5ff9f5b1ecb" /> | <img width="474" height="742" alt="image" src="https://github.com/user-attachments/assets/c7966a49-c8cf-4218-889f-3a8273c2f80d" /> |
 
 ## Requirements
 
