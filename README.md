@@ -8,7 +8,7 @@ For a full feature overview, see the [Zendesk Agent docs](https://docs.kapa.ai/i
 
 |              Main Screen               |             Conversational             |     Inserting into Ticket Composer     |
 | :------------------------------------: | :------------------------------------: | :------------------------------------: |
-| <img width="476" height="742" alt="image" src="https://github.com/user-attachments/assets/942e7ad5-27b3-4715-aec7-ee66ceef9138" /> | <img width="469" height="742" alt="image" src="https://github.com/user-attachments/assets/5ae908c9-1542-45e3-a7c1-b5ff9f5b1ecb" /> | <img width="474" height="742" alt="image" src="https://github.com/user-attachments/assets/c7966a49-c8cf-4218-889f-3a8273c2f80d" /> |
+| <img width="476" height="742" alt="1" src="https://github.com/user-attachments/assets/a8c05ebc-5933-433c-b9c2-32b5b8c08af4" /> | <img width="469" height="742" alt="2" src="https://github.com/user-attachments/assets/a3a9e315-6116-486f-a26d-4e28139dd8d1" /> | <img width="474" height="742" alt="3" src="https://github.com/user-attachments/assets/f6528e24-8ddd-4d1c-8b2b-6504289eba86" /> |
 
 ## Requirements
 
@@ -21,19 +21,23 @@ The app is distributed as a Zendesk private app.
 
 1. **Download the latest release** from the [Releases page](https://github.com/kapa-ai/kapa-zendesk-agent-installation/releases). Grab the `kapa-zendesk-agent-vX.Y.Z.zip` asset.
 
-   <img width="895" alt="Releases page" src="https://github.com/user-attachments/assets/7a5fb2a6-ad3b-497e-a8f4-be6d0c679dce" />
+   <img width="895" height="104" alt="4" src="https://github.com/user-attachments/assets/815a39bd-5c06-498a-99b9-091078426f42" />
+
 
 2. **Open Zendesk Admin Center** → Apps and Integrations → Zendesk Support Apps → Private Apps.
 
-   <img width="877" alt="Private apps" src="https://github.com/user-attachments/assets/5a320f6d-3589-479d-8410-da636679efe9" />
+   <img width="877" height="589" alt="5" src="https://github.com/user-attachments/assets/570b0890-b8dd-4cee-b9cb-a0c45883d896" />
+
 
 3. **Click Upload Private App**, give it a name, and upload the `.zip` you downloaded.
 
-   <img width="1088" alt="Upload private app" src="https://github.com/user-attachments/assets/cf687e59-1f98-44bf-bbcc-d9d16ee1e256" />
+   <img width="1088" height="598" alt="6" src="https://github.com/user-attachments/assets/8f59c93d-6b40-4930-b923-83c1ff05c94b" />
+
 
 4. **Configure the required parameters** (API Key, Project ID, and Integration ID — all from the Kapa Dashboard).
 
-   <img width="1194" alt="Configure parameters" src="https://github.com/user-attachments/assets/daa1e94b-23d7-45a4-a337-9b4602d6f90d" />
+   <img width="1194" height="840" alt="7" src="https://github.com/user-attachments/assets/64521aa4-2b5d-49f7-9102-7b974f549046" />
+
 
 ## Configuration parameters
 
